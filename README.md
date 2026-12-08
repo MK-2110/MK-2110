@@ -1,21 +1,31 @@
 # Hi, I'm Mithun Kumar N 👋
 
-I build practical software: mobile apps, automation tools and web apps.
+**I build mobile apps, backend APIs and automation tools.**
+Kotlin · Java · Python · Flutter · React
 
-## ⌚ Featured: Strive Connect
-My smartwatch lost its app, so I built one. A native Android companion over Bluetooth Low Energy.
+## ⭐ Best work
+
+### ⌚ [Strive Connect](https://github.com/MK-2110/strive-connect)
+My smartwatch lost its app, so I built one: a native Android companion over Bluetooth Low Energy.
+`Kotlin` `Jetpack Compose` `BLE` `Room` `Coroutines`
 
 <a href="https://github.com/MK-2110/strive-connect"><img src="https://raw.githubusercontent.com/MK-2110/strive-connect/main/docs/images/strive_4screens.png" width="420" alt="Strive Connect design mockups"></a>
 
-## 🚀 Projects
-| Project | What it does | Stack |
-|---|---|---|
-| [strive-connect](https://github.com/MK-2110/strive-connect) | Smartwatch companion app | Kotlin, Jetpack Compose, BLE |
-| [Extract_Invoice](https://github.com/MK-2110/Extract_Invoice) | Shipping bill PDFs to Excel | Python, Streamlit |
-| [Jira-inst](https://github.com/MK-2110/Jira-inst) | Jira sprint reports and exports | Python, Flask |
-| [Mailextract](https://github.com/MK-2110/Mailextract) | Bulk PDF download from Gmail | Python, Gmail API |
-| [Sports](https://github.com/MK-2110/Sports) | Turf booking API | Java, Spring Boot |
-| [Task_1](https://github.com/MK-2110/Task_1) | Photo library app | Flutter, FastAPI |
+### 📊 [Jira Sprint Reports](https://github.com/MK-2110/Jira-inst)
+Turns Jira sprints into Excel, Word and PDF reports. `Python` `Flask` `REST`
+
+### 📄 [Shipping Bill Extractor](https://github.com/MK-2110/Extract_Invoice)
+Bulk extraction from customs PDFs into Excel, running locally. `Python` `Streamlit` `pdfplumber`
+
+### 🏟️ [Turf Booking API](https://github.com/MK-2110/Sports)
+Ground booking REST API secured with JWT. `Java` `Spring Boot` `JPA`
+
+## 📂 More projects
+| Project | What it does |
+|---|---|
+| [Photo Library](https://github.com/MK-2110/Task_1) | Flutter app with a FastAPI backend |
+| [ICEGATE PDF Downloader](https://github.com/MK-2110/Mailextract) | Bulk PDF download from Gmail |
+| [3D Portfolio](https://github.com/MK-2110/Mithun-Kumar-N) | Interactive portfolio in React |
 
 ## 🛠️ Tools I've used
 `Kotlin` `Java` `Python` `Dart` `JavaScript` `Jetpack Compose` `Flutter` `Spring Boot` `FastAPI` `Flask` `React` `Streamlit`
